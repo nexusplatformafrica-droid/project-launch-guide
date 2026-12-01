@@ -1,11 +1,11 @@
 {
-  "asset_id": "684731cd-abf8-43b5-b980-bf9e2719cd46",
-  "content_type": "image/png",
-  "created_at": "2026-11-15T17:18:14Z",
+  "version": 1,
+  "asset_id": "cd8c05e1-7e01-4151-a6e8-eb35381d0436",
+  "project_id": "df92fc8b-754d-434d-b72e-4286066cb52e",
+  "url": "/__l5e/assets-v1/cd8c05e1-7e01-4151-a6e8-eb35381d0436/skynews-logo.png",
+  "r2_key": "a/v1/df92fc8b-754d-434d-b72e-4286066cb52e/cd8c05e1-7e01-4151-a6e8-eb35381d0436/skynews-logo.png",
   "original_filename": "skynews-logo.png",
-  "project_id": "cc9d3fdd-2bac-4aba-ab86-ab4cdb89263d",
-  "r2_key": "a/v1/cc9d3fdd-2bac-4aba-ab86-ab4cdb89263d/684731cd-abf8-43b5-b980-bf9e2719cd46/skynews-logo.png",
   "size": 11126,
-  "url": "/__l5e/assets-v1/684731cd-abf8-43b5-b980-bf9e2719cd46/skynews-logo.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-01T10:06:44Z"
 }

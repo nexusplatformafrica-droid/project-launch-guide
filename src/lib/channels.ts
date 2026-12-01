@@ -240,7 +240,7 @@ export const MOVIE_MAX: Channel = {
   short: "MM",
   categoryId: POPULAR_ID,
   category: POPULAR_NAME,
-  stream: "https://watch.hostherb.com/tv-257/index.m3u8",
+  stream: "https://watch.hostherb.com/movie-max-d8cd/index.m3u8",
   playable: true,
   logo: movieMaxLogo.url,
   badge: "bg-ch-film",

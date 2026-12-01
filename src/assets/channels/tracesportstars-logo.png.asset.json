@@ -1,11 +1,11 @@
 {
-  "asset_id": "b6ab2ecb-a147-4d4f-b140-8ddb75e5566f",
-  "content_type": "image/png",
-  "created_at": "2026-11-15T17:18:24Z",
+  "version": 1,
+  "asset_id": "c5559776-ac58-4370-a07b-0ee9ca89eb9f",
+  "project_id": "df92fc8b-754d-434d-b72e-4286066cb52e",
+  "url": "/__l5e/assets-v1/c5559776-ac58-4370-a07b-0ee9ca89eb9f/tracesportstars-logo.png",
+  "r2_key": "a/v1/df92fc8b-754d-434d-b72e-4286066cb52e/c5559776-ac58-4370-a07b-0ee9ca89eb9f/tracesportstars-logo.png",
   "original_filename": "tracesportstars-logo.png",
-  "project_id": "cc9d3fdd-2bac-4aba-ab86-ab4cdb89263d",
-  "r2_key": "a/v1/cc9d3fdd-2bac-4aba-ab86-ab4cdb89263d/b6ab2ecb-a147-4d4f-b140-8ddb75e5566f/tracesportstars-logo.png",
   "size": 45708,
-  "url": "/__l5e/assets-v1/b6ab2ecb-a147-4d4f-b140-8ddb75e5566f/tracesportstars-logo.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-01T10:06:56Z"
 }

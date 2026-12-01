@@ -1,11 +1,11 @@
 {
-  "asset_id": "ab50b14b-b6ab-4aa0-9b72-5cfdd353419b",
-  "content_type": "image/png",
-  "created_at": "2026-11-15T17:18:19Z",
+  "version": 1,
+  "asset_id": "676ae5be-5646-4f57-a20a-62582f54767b",
+  "project_id": "df92fc8b-754d-434d-b72e-4286066cb52e",
+  "url": "/__l5e/assets-v1/676ae5be-5646-4f57-a20a-62582f54767b/telemundo-logo.png",
+  "r2_key": "a/v1/df92fc8b-754d-434d-b72e-4286066cb52e/676ae5be-5646-4f57-a20a-62582f54767b/telemundo-logo.png",
   "original_filename": "telemundo-logo.png",
-  "project_id": "cc9d3fdd-2bac-4aba-ab86-ab4cdb89263d",
-  "r2_key": "a/v1/cc9d3fdd-2bac-4aba-ab86-ab4cdb89263d/ab50b14b-b6ab-4aa0-9b72-5cfdd353419b/telemundo-logo.png",
   "size": 28118,
-  "url": "/__l5e/assets-v1/ab50b14b-b6ab-4aa0-9b72-5cfdd353419b/telemundo-logo.png",
-  "version": 1
+  "content_type": "image/png",
+  "created_at": "2026-12-01T10:06:50Z"
 }
