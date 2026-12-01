@@ -1,7 +1,8 @@
-import { Search, LogIn, Film, Crown } from "lucide-react";
+import { Search, LogIn, Film } from "lucide-react";
 import movieMaxLogo from "@/assets/moviemax-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { comingSoon } from "@/lib/coming-soon";
+import { SubscribeDialog } from "@/components/tv/SubscribeDialog";
 import { cn } from "@/lib/utils";
 
 export type TopTab = "live" | "news" | "sport" | "guide";
@@ -75,11 +76,7 @@ export function TopBar({
             <Film /> Movies
           </a>
         </Button>
-        <Button asChild variant="softGold" size="xs" className="hidden uppercase sm:inline-flex">
-          <a href="https://luofilm.site">
-            <Crown /> Subscribe
-          </a>
-        </Button>
+        <SubscribeDialog />
         <Button variant="softLight" size="xs" className="uppercase" onClick={comingSoon}>
           <LogIn /> Login
         </Button>
